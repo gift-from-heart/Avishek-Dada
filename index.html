@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy Birthday, Abhishek Sir!</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Kalam:wght@400;700&family=Noto+Sans+Devanagari:wght@500;700&family=Nunito:wght@600;800&family=Pacifico&display=swap">
+<style>
+:root{--pink:#ff8fb1;--soft:#fff0f5;--ink:#5a2a3c;--rose:#d6336c;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--soft);color:var(--ink);font-family:Nunito,"Noto Sans Devanagari",system-ui,sans-serif;text-align:center;overflow-x:hidden;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+img{max-width:100%;mix-blend-mode:multiply}
+section{padding:36px 18px;max-width:640px;margin:0 auto;position:relative}
+h1,h2{font-family:Pacifico,"Noto Sans Devanagari",cursive,sans-serif;color:var(--rose);font-weight:400;margin:.2em 0}
+h1{font-size:2.3rem}h2{font-size:1.7rem}
+p{line-height:1.7}
+.np{font-family:Kalam,"Noto Sans Devanagari",sans-serif}
+.hero{display:flex;flex-direction:column;align-items:center;gap:6px;padding-top:84px}
+.hero .row{display:flex;align-items:flex-end;justify-content:center;gap:8px;width:100%}
+.hero .row img{width:34%}
+.name{font-family:Caveat,cursive;font-size:2rem;font-weight:700}
+.float{animation:fl 3s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-10px)}}
+.btn{background:var(--pink);color:#fff;border:0;border-radius:999px;padding:12px 26px;font:800 1.05rem Nunito,"Noto Sans Devanagari",sans-serif;box-shadow:0 4px 0 #e0608a;cursor:pointer}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #e0608a}
+.btn:focus-visible,.card:focus-visible,.bal:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+.note{background:#fff;border:2px solid var(--pink);border-radius:16px;padding:10px 12px;font-weight:700;margin:8px 0}
+.lbl{font-weight:800;color:var(--rose);margin:10px 0 4px}
+#sky{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
+.bal{position:relative;cursor:pointer;animation:fl 3s ease-in-out infinite;user-select:none;-webkit-tap-highlight-color:transparent}
+.bal img{width:100%;pointer-events:none}
+.bal.pop{animation:pop .35s forwards;pointer-events:none}
+@keyframes pop{to{transform:scale(1.8);opacity:0}}
+#wish{min-height:80px;background:#fff;border:3px dashed var(--pink);border-radius:18px;padding:14px;font-weight:800;font-size:1.1rem;display:flex;align-items:center;justify-content:center}
+#wish.flash{animation:flash .7s}
+@keyframes flash{0%{transform:scale(1.07);background:#ffd9e6}100%{transform:scale(1);background:#fff}}
+#read{display:none;text-align:left;background:#fff;border-radius:18px;padding:12px 14px;margin-top:12px;box-shadow:0 4px 14px #ff8fb133}
+#read h3{margin:0 0 6px;text-align:center;color:var(--rose);font-size:1.05rem}
+#log{margin:0;padding-left:22px}
+#log li{margin:4px 0;line-height:1.5}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.card{background:#fff;border-radius:18px;padding:10px;box-shadow:0 4px 14px #ff8fb133;cursor:pointer;font-size:.85rem}
+.card img{width:80%}
+.card b{display:block;color:var(--rose)}
+.card span{display:none}
+.card.on span{display:block}
+.card.on img{display:none}
+.frame{position:relative;width:min(300px,80%);margin:10px auto}
+.frame .ph{position:absolute;left:22%;top:27.3%;width:63%;aspect-ratio:1/1;object-fit:cover;border-radius:50%;mix-blend-mode:normal}
+.frame .fr{position:relative;width:100%;display:block}
+.letter{background-size:cover;background-position:center;padding:64px 44px;text-align:left;font-family:Caveat,cursive;font-size:1.35rem;line-height:1.45;color:#4a3426;border-radius:8px;box-shadow:0 6px 20px #0002;display:flow-root}
+.letter h2{text-align:center;font-size:1.5rem}
+.letter.np{font-family:Kalam,"Noto Sans Devanagari",sans-serif;font-size:1.05rem;line-height:1.85}
+.sk{width:36%;float:right;margin:0 0 4px 8px}
+.chips{display:flex;flex-direction:column;gap:10px;margin:14px 0 22px}
+.chip{background:#fff;border:2px solid var(--pink);border-radius:18px;padding:12px 14px;font-weight:700;color:var(--rose);box-shadow:0 4px 14px #ff8fb133}
+.propose{background:#fff;border:3px dashed var(--pink);border-radius:24px;padding:22px 16px;margin-top:6px}
+.propose .big{font-size:1.35rem;font-weight:700;color:var(--rose);margin:6px 0}
+.propose .sign{font-size:1.05rem;font-weight:700;margin-top:14px}
+.party{border-radius:26px;background-size:cover;background-position:center}
+.arena{position:relative;height:150px;margin-top:10px}
+#no{position:absolute;left:58%;top:50px;background:#bbb;box-shadow:0 4px 0 #999;transition:left .25s,top .25s}
+#yes{position:absolute;left:12%;top:50px}
+#gbox{display:none;background:#fff;border-radius:18px;padding:16px;margin-top:12px;border:2px solid var(--pink)}
+.cf{position:fixed;top:-30px;font-size:1.6rem;animation:dr linear forwards;z-index:9;pointer-events:none}
+@keyframes dr{to{transform:translateY(110vh) rotate(360deg)}}
+.deco{position:absolute;width:56px;opacity:.9;pointer-events:none}
+#music{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:10;padding:10px 14px;font-size:1.1rem}
+footer{padding:30px 18px 70px;font-family:Caveat,cursive;font-size:1.4rem}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <img class="deco float" data-img="cat" style="left:6px;top:14px;width:70px" alt="">
+  <img class="deco float" data-img="envelope" style="right:6px;top:18px;width:64px" alt="">
+  <h1>Happy Birthday!</h1>
+  <div class="name">Abhishek Bhandari Sir 🎂</div>
+  <div class="np" style="font-weight:700;color:var(--rose)">जन्मदिनको हार्दिक शुभकामना, सर! 🎉</div>
+  <div class="row"><img class="float" data-img="cartoon" alt="Cartoon teacher waving"><img class="float" data-img="cake" style="width:36%" alt="Birthday cake"></div>
+  <p>From your students Aman Sah &amp; Krishna Mandal, with lots of love 💗<br>Tap the balloons below to pop them!</p>
+</section>
+
+<section>
+  <h2>Pop the Balloons 🎈</h2>
+  <div class="note">
+    👇 Pop every balloon and <u>read the message that appears below</u> each time. Please don’t ignore the messages, Sir. They are from our heart! 💗
+    <br><span class="np">बेलुन फुटाउनुहोस् र तल देखिने सन्देश अवश्य पढ्नुहोस्। सन्देश बेवास्ता नगर्नुहोला, सर! 🥺</span>
+  </div>
+  <div id="sky"></div>
+  <div class="lbl">👇 Your message</div>
+  <div id="wish" aria-live="polite">Pop a balloon to read a wish for you…</div>
+  <p id="cnt" style="font-weight:800"></p>
+  <div id="read"><h3>📖 Messages you have read</h3><ol id="log"></ol></div>
+  <p style="margin-top:14px"><button class="btn" id="again" style="display:none">Pop again 🎈</button></p>
+</section>
+
+<section>
+  <h2>Little Things We Love</h2>
+  <p>Tap each one!</p>
+  <div class="cards">
+    <div class="card" tabindex="0" role="button"><img data-img="cake" alt=""><b>Cake</b><span>May your year be sweeter than this cake, Sir!</span></div>
+    <div class="card" tabindex="0" role="button"><img data-img="pen" alt=""><b>Pen</b><span>Every answer we wrote, you taught us first.</span></div>
+    <div class="card" tabindex="0" role="button"><img data-img="books" alt=""><b>Books</b><span>Every page we passed in Class 10 has your name on it.</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Our Favourite Sir</h2>
+  <div class="frame"><img class="ph" data-img="photo" alt="Abhishek Sir"><img class="fr" data-img="frame" alt=""></div>
+  <img data-img="teddy" style="width:42%" class="float" alt="">
+</section>
+
+<section>
+  <div class="letter" id="letter">
+    <img class="sk" data-img="sketch" alt="">
+    <h2>Dear Abhishek Sir,</h2>
+    Happy Birthday! 🎉 Thank you for teaching us in Class 10 coaching and for helping us walk towards our exams with confidence. We miss your classes so, so much.<br><br>
+    Thank you for standing with us in our bad times. When we doubted ourselves, you believed in us first.<br><br>
+    You have shown us that real strength is not about how easy the road is, but how bravely and steadily you keep walking it. Every day you come with a smile and give your whole heart. You are our biggest inspiration, Sir.<br><br>
+    We wish you good health, happiness, peace and success, today and always. 💗<br><br>
+    <i>With love, Aman Sah &amp; Krishna Mandal</i>
+  </div>
+</section>
+
+<section>
+  <h2 class="np">नेपालीमा शुभकामना 🌷</h2>
+  <div class="chips np">
+    <div class="chip">जन्मदिनको हार्दिक शुभकामना, सर! 🎂</div>
+    <div class="chip">सधैँ स्वस्थ रहनुहोस्, सधैँ खुसी रहनुहोस्! 💗</div>
+    <div class="chip">तपाईँको जीवन सफल र उज्यालो होस्! 🌟</div>
+  </div>
+  <div class="letter np" id="letter2">
+    <h2>आदरणीय अभिषेक सर,</h2>
+    जन्मदिनको हार्दिक मंगलमय शुभकामना! 🎉<br><br>
+    कक्षा १० को कोचिङमा हामीलाई पढाउनु भएकोमा, हरेक कठिन प्रश्नलाई सजिलो बनाइदिनु भएकोमा र परीक्षा पास गर्न हामीलाई साथ दिनु भएकोमा तपाईँलाई धेरै धेरै धन्यवाद। हामीलाई तपाईँको कक्षा साह्रै सम्झना आउँछ।<br><br>
+    हाम्रो नराम्रो समयमा तपाईँले हामीलाई साथ दिनुभयो। हामीले आफैँमाथि विश्वास गुमाउँदा तपाईँले हामीमाथि विश्वास गर्नुभयो। त्यो कुरा हामी कहिल्यै भुल्दैनौँ।<br><br>
+    तपाईँ हाम्रा लागि साहस र मेहनतको जीवित उदाहरण हुनुहुन्छ। बाटो जस्तोसुकै भए पनि हार नमानी अघि बढ्न सकिन्छ भन्ने कुरा तपाईँबाट हामीले सिक्यौँ। तपाईँ हाम्रा प्रेरणा हुनुहुन्छ।<br><br>
+    भगवान्‌ले तपाईँलाई सधैँ स्वस्थ, सुखी र खुसी राखून्। तपाईँका सबै सपना पूरा होऊन्, जीवनमा अपार सफलता, शान्ति र माया मिलिरहोस्। लामो आयु र उज्यालो भविष्य होस्। 💗<br><br>
+    <i>तपाईँका प्यारा विद्यार्थीहरू,<br>अमन शाह र कृष्ण मण्डल</i>
+  </div>
+</section>
+
+<section>
+  <h2 class="np">एउटा सानो अनुरोध 😄</h2>
+  <div class="propose np">
+    <div style="font-size:2.2rem">💍🥰🍛</div>
+    <div class="big">छिटै बिहे गर्नु दाइ! 💍</div>
+    <div class="big">बिहेको भोज पनि खुवाउनु है! 🍛🎉</div>
+    <p>तपाईँ आफ्नो प्यारो विद्यार्थीलाई नभुल्नुहोस्। 🥺</p>
+    <div class="sign">तपाईँको प्यारो विद्यार्थी<br>अमन शाह र कृष्ण मण्डल 💗</div>
+    <div style="margin-top:14px"><button class="btn" id="promise">हुन्छ, सर? 😄</button></div>
+    <p id="promiseAns" class="big" style="min-height:1.5em"></p>
+  </div>
+</section>
+
+<section>
+  <h2>A Gift for You 🎁</h2>
+  <img data-img="mascot" style="width:55%" class="float" alt="">
+  <div><button class="btn" id="gbtn">Open your gift</button></div>
+  <div id="gbox">
+    <p style="font-family:Caveat,cursive;font-size:1.5rem;margin:0">This surprise was made by <b>Aman Sah</b><br>and the idea was suggested by <b>Krishna Mandal</b>,<br>your two students who love you very much 💗</p>
+  </div>
+</section>
+
+<section class="party" id="party">
+  <h2>Party Time? 🥳</h2>
+  <p style="font-weight:800">Sir, it’s your special day… will you please give us a birthday party? 🥺🍰<br><span class="np">सर, हामीलाई जन्मदिनको पार्टी दिनुहुन्छ नि? 🥺</span><br><span style="font-family:Caveat,cursive;font-size:1.3rem">– Aman &amp; Krishna</span></p>
+  <div class="arena" id="arena">
+    <button class="btn" id="yes">Yes! 🎉</button>
+    <button class="btn" id="no">No 😢</button>
+  </div>
+  <p id="ans" style="font-family:Caveat,Kalam,cursive;font-size:1.6rem" aria-live="polite"></p>
+</section>
+
+<footer>Happy Birthday, Sir! 🎂💗<br>Stay healthy, stay strong, stay smiling.<br><span class="np" style="font-size:1.1rem">जन्मदिनको धेरै धेरै शुभकामना! 🌷</span></footer>
+
+<audio id="song" loop preload="auto"></audio>
+<button class="btn" id="music" aria-label="Play or pause music" style="display:none">🎵</button>
+
+<script>
+const IMG={"photo":"sir.jpeg","sketch":"cute (1).jpeg","pen":"cute (2).jpeg","cake":"cute (3).jpeg","books":"cute (4).jpeg","paper":"cute (5).jpeg","balloon":"cute (6).jpeg","frame":"cute (7).jpeg","collage":"cute (8).jpeg","teddy":"cute (9).jpeg","envelope":"cute (10).jpeg","cat":"cute (11).jpeg","mascot":"cute (12).jpeg","cartoon":"cute (13).jpeg"};
+const SONG="song.mp3";
+const url=u=>u.startsWith('data:')?u:encodeURI(u);
+document.querySelectorAll('[data-img]').forEach(e=>e.src=url(IMG[e.dataset.img]));
+document.querySelectorAll('.letter').forEach(l=>l.style.backgroundImage='url("'+url(IMG.paper)+'")');
+document.getElementById('party').style.backgroundImage='linear-gradient(rgba(255,255,255,.6),rgba(255,255,255,.6)),url("'+url(IMG.collage)+'")';
+
+/* ---------- music ---------- */
+const song=document.getElementById('song'),mbtn=document.getElementById('music');
+let wantMusic=true;
+if(SONG){
+  song.src=url(SONG);mbtn.style.display='block';
+  const upd=()=>mbtn.textContent=song.paused?'🔇':'🎵';
+  const play=()=>song.play().then(upd).catch(upd);
+  song.addEventListener('error',()=>mbtn.style.display='none');
+  mbtn.onclick=()=>{ if(song.paused){wantMusic=true;play()}else{wantMusic=false;song.pause();upd()} };
+  document.addEventListener('pointerdown',e=>{ if(wantMusic&&song.paused&&!e.target.closest('#music'))play() });
+  upd();
+}
+
+/* ---------- effects ---------- */
+function confetti(n){
+  const em=['🎈','💗','🌷','✨','🎉','🦋','🎀'];
+  for(let i=0;i<(n||30);i++){
+    const s=document.createElement('span');s.className='cf';
+    s.textContent=em[i%em.length];
+    s.style.left=Math.random()*95+'vw';
+    s.style.animationDuration=(2+Math.random()*2.5)+'s';
+    document.body.appendChild(s);setTimeout(()=>s.remove(),5000);
+  }
+}
+function popSound(){
+  try{
+    const c=new (window.AudioContext||window.webkitAudioContext)(),o=c.createOscillator(),g=c.createGain(),t=c.currentTime;
+    o.type='triangle';o.frequency.setValueAtTime(500+Math.random()*300,t);o.frequency.exponentialRampToValueAtTime(90,t+.12);
+    g.gain.setValueAtTime(.25,t);g.gain.exponentialRampToValueAtTime(.001,t+.14);
+    o.connect(g);g.connect(c.destination);o.start();o.stop(t+.15);setTimeout(()=>c.close(),400);
+  }catch(e){}
+}
+
+/* ---------- balloon game ---------- */
+const wishes=[
+ 'Wishing you strong health every single day 💪',
+ 'Thank you for teaching us with so much patience 📚',
+ 'We miss your coaching classes so much! 🥹',
+ 'Thank you for standing by us in our bad times 🤝',
+ 'You are the strongest person we know, Sir ⭐',
+ 'May all your dreams come true this year 🌟',
+ 'जन्मदिनको हार्दिक शुभकामना, सर! 🎂',
+ 'सधैँ स्वस्थ र खुसी रहनुहोस् 💗',
+ 'तपाईँका सबै सपना पूरा होऊन् 🌟'];
+const hues=[0,40,120,200,260,310,160,90,340];
+let popped=0;
+const sky=document.getElementById('sky'),cnt=document.getElementById('cnt'),again=document.getElementById('again');
+const wishBox=document.getElementById('wish'),readBox=document.getElementById('read'),log=document.getElementById('log');
+wishes.forEach((w,i)=>{
+  const b=document.createElement('div');b.className='bal';b.tabIndex=0;b.setAttribute('role','button');
+  b.style.animationDelay=(i*.4)+'s';
+  b.innerHTML='<img src="'+url(IMG.balloon)+'" style="filter:hue-rotate('+hues[i]+'deg) saturate(1.6)" alt="Balloon">';
+  const doPop=()=>{
+    if(b.classList.contains('pop'))return;
+    b.classList.add('pop');popped++;popSound();
+    wishBox.textContent=w;
+    wishBox.classList.remove('flash');void wishBox.offsetWidth;wishBox.classList.add('flash');
+    wishBox.scrollIntoView({behavior:'smooth',block:'nearest'});
+    const li=document.createElement('li');li.textContent=w;log.appendChild(li);
+    readBox.style.display='block';
+    cnt.textContent=popped+' / '+wishes.length+' messages read';
+    if(popped===wishes.length){
+      cnt.textContent='Thank you for reading all '+wishes.length+' messages, Sir! 🎉';
+      again.style.display='inline-block';confetti(50);
+    }
+  };
+  b.onclick=doPop;
+  b.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();doPop()}};
+  sky.appendChild(b);
+});
+again.onclick=()=>{
+  document.querySelectorAll('.bal').forEach(b=>b.classList.remove('pop'));
+  popped=0;cnt.textContent='';again.style.display='none';
+  log.innerHTML='';readBox.style.display='none';
+  wishBox.textContent='Pop a balloon to read a wish for you…';
+};
+
+/* ---------- cards + gift + promise ---------- */
+document.querySelectorAll('.card').forEach(c=>{
+  c.onclick=()=>c.classList.toggle('on');
+  c.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();c.classList.toggle('on')}};
+});
+document.getElementById('gbtn').onclick=()=>{document.getElementById('gbox').style.display='block';confetti(25)};
+document.getElementById('promise').onclick=()=>{
+  document.getElementById('promiseAns').textContent='धन्यवाद सर! हामी भोजमा पक्का आउँछौँ! 🥳🍛';
+  confetti(40);
+};
+
+/* ---------- party: the No button runs away ---------- */
+const no=document.getElementById('no'),yes=document.getElementById('yes'),arena=document.getElementById('arena');
+function run(e){
+  if(e)e.preventDefault();
+  const aw=Math.max(0,arena.clientWidth-no.offsetWidth),ah=Math.max(0,arena.clientHeight-no.offsetHeight);
+  let x,y,tries=0;
+  do{
+    x=Math.random()*aw;y=Math.random()*ah;tries++;
+  }while(tries<40&&x<yes.offsetLeft+yes.offsetWidth+12&&x+no.offsetWidth>yes.offsetLeft-12&&y<yes.offsetTop+yes.offsetHeight+12&&y+no.offsetHeight>yes.offsetTop-12);
+  no.style.left=x+'px';no.style.top=y+'px';
+}
+['pointerenter','pointerdown','touchstart','click'].forEach(ev=>no.addEventListener(ev,run));
+yes.onclick=()=>{
+  document.getElementById('ans').textContent='Yaaay! Thank you, Sir! धन्यवाद सर! Aman and Krishna are so happy 💗';
+  no.style.display='none';confetti(60);
+};
+</script>
+</body>
+</html>
